@@ -1,0 +1,217 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    transition: opacity 1s ease;
+    background:#050505;
+    color:#00ff88;
+    font-family:'Orbitron',sans-serif;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+}
+
+/* Main Container */
+.container{
+    text-align:center;
+}
+
+/* Title */
+h1{
+    font-size:70px;
+    letter-spacing:8px;
+
+    text-shadow:
+    0 0 5px #00ff88,
+    0 0 10px #00ff88,
+    0 0 20px #00ff88;
+
+    margin-bottom:25px;
+}
+
+/* Subtitle */
+.subtitle{
+
+    color:#8a8a8a;
+
+    font-size:18px;
+
+    margin-bottom:50px;
+
+    letter-spacing:3px;
+
+}
+
+/* Button */
+button{
+
+    padding:18px 45px;
+
+    font-size:18px;
+
+    background:transparent;
+
+    color:#00ff88;
+
+    border:2px solid #00ff88;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    letter-spacing:3px;
+
+}
+
+/* Hover Effect */
+button:hover{
+
+    background:#00ff88;
+
+    color:black;
+
+    box-shadow:
+    0 0 15px #00ff88,
+    0 0 30px #00ff88;
+
+    transform:scale(1.08);
+
+}
+
+/* Footer */
+.footer{
+
+    margin-top:80px;
+
+    color:#555;
+
+    font-size:12px;
+
+    letter-spacing:4px;
+
+}
+/* Fade In Animation */
+
+.container{
+
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+/* Title Flicker */
+
+h1{
+
+    animation:flicker 3s infinite;
+
+}
+
+@keyframes flicker{
+
+    0%,18%,22%,25%,53%,57%,100%{
+
+        opacity:1;
+
+    }
+
+    20%,24%,55%{
+
+        opacity:0.6;
+
+    }
+
+}
+button{
+
+    animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        box-shadow:0 0 0px #00ff88;
+
+    }
+
+    50%{
+
+        box-shadow:0 0 20px #00ff88;
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0px #00ff88;
+
+    }
+
+}
+#bootText{
+
+    font-size:32px;
+
+    color:#00ff88;
+
+    text-align:center;
+
+    text-shadow:0 0 15px #00ff88;
+
+    animation:fadeIn 1s ease;
+
+}
+#bootText{
+
+    font-size:32px;
+
+    color:#00ff88;
+
+    text-align:center;
+
+    text-shadow:0 0 15px #00ff88;
+
+    animation:fadeIn 1s ease;
+
+}
+#bootText{
+
+    font-size:34px;
+
+    color:#00ff88;
+
+    text-shadow:0 0 15px #00ff88;
+
+    text-align:center;
+
+    width:80%;
+
+    margin:auto;
+
+    line-height:1.6;
+
+}
